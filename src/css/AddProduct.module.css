@@ -1,0 +1,120 @@
+/* AddProduct.module.css */
+.container {
+    min-height: 90vh;
+    background: linear-gradient(to bottom, #fffaf0, #fef3c7);
+    padding: 2rem 1rem;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .card {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(139, 69, 19, 0.15);
+    padding: 2.5rem;
+    margin: 2rem 0;
+  }
+  
+  .title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.8rem;
+    color: #92400e;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .field {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .field label {
+    font-weight: 600;
+    color: #5d4037;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+  }
+  
+  .input,
+  .textarea {
+    padding: 0.9rem 1.2rem;
+    border: 2px solid #d7ccc8;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: all 0.3s;
+    background: #fdfaf7;
+  }
+  
+  .input:focus,
+  .textarea:focus {
+    outline: none;
+    border-color: #f59e0b;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(251, 146, 60, 0.15);
+  }
+  
+  .textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+  
+  .error {
+    color: #e11d48;
+    font-size: 0.9rem;
+    margin-top: 0.4rem;
+    font-weight: 500;
+  }
+  
+  /* Vista previa */
+  .preview {
+    margin-top: 1rem;
+  }
+  
+  .previewTitle {
+    margin-bottom: 0.5rem;
+    color: #92400e;
+    font-weight: 600;
+  }
+  
+  .previewImg {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border: 3px solid #ffe0b2;
+  }
+  
+  /* Botón */
+  .submitBtn {
+    margin-top: 1.5rem;
+    padding: 1rem 2rem;
+    background: #f59e0b;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  
+  .submitBtn:hover {
+    background: #d97706;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(217, 119, 6, 0.3);
+  }
+  
+  .submitBtn:disabled {
+    background: #a37a4e;
+    cursor: not-allowed;
+    transform: none;
+  }
