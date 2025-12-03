@@ -4,6 +4,7 @@ import styles from "../css/Home.module.css";
 
 function Home() {
   const { products } = useProducts();
+  const { addToCart } = useProducts();
 
   return (
     <div className={styles.container}>
@@ -59,7 +60,7 @@ function Home() {
                 </p>
 
                 <div className={styles.actions}>
-                  <button className={styles.cartBtn}>
+                  <button className={styles.cartBtn} onClick={() => addToCart(product)}>
                     Agregar al carrito
                   </button>
                   <button className={styles.favBtn} title="Favorito">

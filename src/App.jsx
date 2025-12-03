@@ -5,8 +5,9 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom'
 
 import Navbar from './components/Navbar'
 import Home from './pages/Home';
-import Productos from './pages/productos'
 import AddProductPage from './pages/AddProductPage';
+import Cart from './pages/Cart';
+import Contact from './pages/Contact';
 
 function App() {
   const [count, setCount] = useState(0)
@@ -19,6 +20,8 @@ function App() {
       <Routes>
         <Route path='/' element={<Home />} />
         <Route path='/Agregar' element={<AddProductPage />} />
+        <Route path='/carrito' element={<Cart />} />
+        <Route path='/contacto' element={<Contact />} />
       </Routes>
       </BrowserRouter>
     </ProductProvider>

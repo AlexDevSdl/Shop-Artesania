@@ -1,7 +1,9 @@
 import { NavLink } from "react-router-dom";
 import styles from "../css/Navbar.module.css";
+import { useProducts } from "../context/ProductContext";
 
 function Navbar() {
+    const { cartCount } = useProducts();
   return (
     <nav className={styles.Navbar}>
       <div className={styles.container}>
@@ -17,7 +19,8 @@ function Navbar() {
           </NavLink>
 
           <NavLink to="/carrito" className={({ isActive }) =>  isActive ? `${styles.navLink} ${styles.active}` : styles.navLink } >
-            Carrito
+            Carrito 
+            {cartCount > 0 && (<span className={styles.cartBadge}>{cartCount}</span>)}
           </NavLink>
 
           <NavLink to="/contacto" className={({ isActive }) =>  isActive ? `${styles.navLink} ${styles.active}` : styles.navLink } >
